@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Switch</string>
+    <string name="menu_name_11">Connect</string>
+    <string name="menu_name_12">Disconnect</string>
+    <string name="menu_name_21">Brightness …</string>
+    <string name="menu_name_22">Light Color …</string>
+    <string name="menu_name_23">Screen Time Out …</string>
+    <string name="menu_name_24">Battery Level …</string>
+    <string name="switch_name_1">ON</string>
+    <string name="switch_name_2">OFF</string>
+    <string name="text_name_1">Brightness</string>
+    <string name="text_name_2">Light Color</string>
+    <string name="text_name_3">Red</string>
+    <string name="text_name_4">Green</string>
+    <string name="text_name_5">Blue</string>
+    <string name="text_name_6">Screen Time Out</string>
+    <string name="button_name_1">15 seconds</string>
+    <string name="button_name_2">30 seconds</string>
+    <string name="button_name_3">1 minute</string>
+    <string name="button_name_4">2 minutes</string>
+    <string name="button_name_5">5 minutes</string>
+    <string name="button_name_6">10 minutes</string>
+    <string name="button_name_7">30 minutes</string>
+    <string name="button_name_8">Never</string>
+</resources>
