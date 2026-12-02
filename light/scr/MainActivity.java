@@ -3,6 +3,8 @@
 // cilent-server network over bluetooth
 // server side
 // Android 6 Api 23
+//
+// companion app : switch
 
 package balikbayan.box.light;
 
