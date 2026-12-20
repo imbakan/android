@@ -245,7 +245,7 @@ public class DownloadFile {
             }
 
             fos.close();
-/*
+
             str = "Cleaning up ...";
             sendMessage(handler, DIALOG_LABEL, str);
 
@@ -268,7 +268,7 @@ public class DownloadFile {
 
             file = new File(temporaryPathname2);
             file.delete();
-*/
+
         } catch (IOException e) {
 
         }
