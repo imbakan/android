@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">bt_server</string>
+    <string name="menu_name_11">Run Server</string>
+    <string name="menu_name_12">Shutdown Server</string>
+    <string name="menu_name_21">Close Client</string>
+</resources>
