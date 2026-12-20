@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">bt_client</string>
+    <string name="menu_name_11">Connect …</string>
+    <string name="menu_name_12">Disconnect</string>
+    <string name="menu_name_21">Copy …</string>
+    <string name="text_name_1">Connect To</string>
+</resources>

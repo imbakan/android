@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="unselected_color">#FFCAC4D0</color>
+    <color name="selected_color">#FF49454F</color>
+</resources>
